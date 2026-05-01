@@ -1,0 +1,116 @@
+﻿@{
+    ViewData["Title"] = "Register";
+}
+
+@model websiteProject.Models.VW_User_Account
+
+<div class="container d-flex justify-content-center align-items-center"
+     style="min-height:90vh;">
+     
+
+    <div class="card shadow-lg border-0 rounded-4 p-4"
+         style="width: 420px;">
+
+        <div class="text-center mb-4">
+            <h3 class="fw-bold">Create Account</h3>
+            <p class="text-muted">Please fill in the form</p>
+        </div>
+
+        <form asp-action="Register"
+              asp-controller="User"
+              method="post">
+
+            @Html.AntiForgeryToken()
+
+            <div asp-validation-summary="ModelOnly"
+                 class="text-danger mb-3"></div>
+
+            <!-- User Name -->
+            <div class="mb-3">
+                <label asp-for="User_Name"
+                       class="form-label"></label>
+
+                <input asp-for="User_Name"
+                       class="form-control"
+                       placeholder="Enter User Name" />
+
+                <span asp-validation-for="User_Name"
+                      class="text-danger"></span>
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+                <label asp-for="User_Email"
+                       class="form-label"></label>
+
+                <input asp-for="User_Email"
+                       class="form-control"
+                       placeholder="Enter Email" />
+
+                <span asp-validation-for="User_Email"
+                      class="text-danger"></span>
+            </div>
+
+            <!-- Password -->
+            <div class="mb-3">
+                <label asp-for="User_Password"
+                       class="form-label"></label>
+
+                <input asp-for="User_Password"
+                       class="form-control"
+                       placeholder="Enter Password" />
+
+                <span asp-validation-for="User_Password"
+                      class="text-danger"></span>
+            </div>
+
+            <!-- Confirm Password -->
+            <div class="mb-4">
+                <label asp-for="Confirm_Password"
+                       class="form-label"></label>
+
+                <input asp-for="Confirm_Password"
+                       class="form-control"
+                       placeholder="Confirm Password" />
+
+                <span asp-validation-for="Confirm_Password"
+                      class="text-danger"></span>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="d-grid">
+                <button type="submit"
+                        class="btn btn-primary rounded-3">
+                    Register
+                </button>
+            </div>
+
+        </form>
+
+        <div class="text-center mt-3">
+            <small>
+                Already have an account?
+                <a asp-action="Login"
+                   asp-controller="User"
+                   class="text-decoration-none">
+                    Login here
+                </a>
+            </small>
+        </div>
+
+    </div>
+
+</div>
+
+
+@* to show the errors 
+ *@
+ 
+ <div asp-validation-summary="ModelOnly">
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

@@ -1,0 +1,272 @@
+﻿@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResource> Localizer
+
+@{
+    ViewData["Title"] = Localizer["Home"];
+}
+
+@using websiteProject.Models
+@model List<Employee>
+
+<!-- Hero Start -->
+<div class="container-fluid p-0 mb-5">
+    <div class="owl-carousel header-carousel position-relative">
+        <div class="owl-carousel-item position-relative">
+            <img class="img-fluid" src="@Url.Content("~/assets/img/myimg/HPpic.png?v=50")" alt="Employee Management System">
+            <div class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center"
+                 style="background: rgba(24, 29, 56, .55);">
+                <div class="container">
+                    <div class="row justify-content-start">
+                        <div class="col-sm-10 col-lg-8">
+                            <h5 class="text-primary text-uppercase mb-3 animated slideInDown">
+                                @Localizer["Home_Carousel_SubTitle"]
+                            </h5>
+                            <h1 class="display-3 text-white animated slideInDown">
+                                @Localizer["Home_Carousel_MainTitle"]
+                            </h1>
+                            <p class="fs-5 text-white mb-4 pb-2">
+                                @Localizer["Home_Carousel_Description"]
+                            </p>
+                            <a href="#employees-section" class="btn btn-primary py-md-3 px-md-5 me-3 animated slideInLeft">
+                                @Localizer["ViewEmployees"]
+                            </a>
+                            <a href="#stats-section" class="btn btn-light py-md-3 px-md-5 animated slideInRight">
+                                @Localizer["Statistics"]
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Hero End -->
+<!-- Services Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="service-item text-center pt-3 h-100">
+                    <div class="p-4">
+                        <i class="fa fa-3x fa-users text-primary mb-4"></i>
+                        <h5 class="mb-3">@Localizer["Employees"]</h5>
+                        <p>@Localizer["Home_Service_Employees_Description"]</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="service-item text-center pt-3 h-100">
+                    <div class="p-4">
+                        <i class="fa fa-3x fa-building text-primary mb-4"></i>
+                        <h5 class="mb-3">@Localizer["Departments"]</h5>
+                        <p>@Localizer["Home_Service_Departments_Description"]</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-12 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="service-item text-center pt-3 h-100">
+                    <div class="p-4">
+                        <i class="fa fa-3x fa-user-check text-primary mb-4"></i>
+                        <h5 class="mb-3">@Localizer["ActiveEmployees"]</h5>
+                        <p>@Localizer["Home_Service_ActiveEmployees_Description"]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Services End -->
+<!-- About Start -->
+<div class="container-xxl py-5" id="about-section">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s" style="min-height: 400px;">
+                <div class="position-relative h-100">
+                    <img class="img-fluid position-absolute w-100 h-100"
+                         src="@Url.Content("~/assets/img/myimg/newcolorpic.png?v=50")"
+                         alt="About System"
+                         style="object-fit: cover;">
+                </div>
+            </div>
+
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
+                <h6 class="section-title bg-white text-start text-primary pe-3">
+                    @Localizer["AboutSystem"]
+                </h6>
+                <h1 class="mb-4">@Localizer["Home_About_MainTitle"]</h1>
+                <p class="mb-4">@Localizer["Home_About_Paragraph1"]</p>
+                <p class="mb-4">@Localizer["Home_About_Paragraph2"]</p>
+
+                <div class="row gy-2 gx-4 mb-4">
+                    <div class="col-sm-6">
+                        <p class="mb-0">
+                            <i class="fa fa-arrow-right text-primary me-2"></i>
+                            @Localizer["ManageEmployees"]
+                        </p>
+                    </div>
+                    <div class="col-sm-6">
+                        <p class="mb-0">
+                            <i class="fa fa-arrow-right text-primary me-2"></i>
+                            @Localizer["ManageDepartments"]
+                        </p>
+                    </div>
+                    <div class="col-sm-6">
+                        <p class="mb-0">
+                            <i class="fa fa-arrow-right text-primary me-2"></i>
+                            @Localizer["TrackActiveEmployees"]
+                        </p>
+                    </div>
+                    <div class="col-sm-6">
+                        <p class="mb-0">
+                            <i class="fa fa-arrow-right text-primary me-2"></i>
+                            @Localizer["RolePermissions"]
+                        </p>
+                    </div>
+                </div>
+
+                <a class="btn btn-primary py-3 px-5 mt-2"
+                   asp-controller="Home"
+                   asp-action="Contact">
+                    @Localizer["Contact"]
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- About End -->
+<!-- Statistics Start -->
+<div class="container-xxl py-5" id="stats-section">
+    <div class="container">
+        <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+            <h6 class="section-title bg-white text-center text-primary px-3">
+                @Localizer["Statistics"]
+            </h6>
+            <h1 class="mb-5">@Localizer["Home_Statistics_MainTitle"]</h1>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-3 col-md-6 wow zoomIn" data-wow-delay="0.1s">
+                <div class="service-item text-center pt-3 h-100">
+                    <div class="p-4">
+                        <i class="fa fa-users fa-3x text-primary mb-4"></i>
+                        <h2 class="mb-2">@ViewBag.TotalEmployees</h2>
+                        <p class="mb-0">@Localizer["TotalEmployees"]</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 wow zoomIn" data-wow-delay="0.3s">
+                <div class="service-item text-center pt-3 h-100">
+                    <div class="p-4">
+                        <i class="fa fa-building fa-3x text-primary mb-4"></i>
+                        <h2 class="mb-2">@ViewBag.TotalDepartments</h2>
+                        <p class="mb-0">@Localizer["TotalDepartments"]</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 wow zoomIn" data-wow-delay="0.5s">
+                <div class="service-item text-center pt-3 h-100">
+                    <div class="p-4">
+                        <i class="fa fa-user-check fa-3x text-primary mb-4"></i>
+                        <h2 class="mb-2">@ViewBag.ActiveEmployees</h2>
+                        <p class="mb-0">@Localizer["ActiveEmployees"]</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 wow zoomIn" data-wow-delay="0.7s">
+                <div class="service-item text-center pt-3 h-100">
+                    <div class="p-4">
+                        <i class="fa fa-user-times fa-3x text-primary mb-4"></i>
+                        <h2 class="mb-2">@ViewBag.InactiveEmployees</h2>
+                        <p class="mb-0">@Localizer["InactiveEmployees"]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Statistics End -->
+<!-- Employees Start -->
+<div class="container-xxl py-5" id="employees-section">
+    <div class="container">
+        <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+            <h6 class="section-title bg-white text-center text-primary px-3">
+                @Localizer["Employees"]
+            </h6>
+            <h1 class="mb-5">@Localizer["Home_Employees_MainTitle"]</h1>
+        </div>
+
+        <div class="row g-4">
+            @foreach (var data in Model)
+            {
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="team-item bg-light h-100">
+                        <div class="overflow-hidden">
+                            <img class="img-fluid"
+                                 src="@(string.IsNullOrWhiteSpace(data.Image_Name)
+                                                                      ? Url.Content("~/assets/img/myimg/person.jpg")
+                                                                      : Url.Content("~/Skin_Files/" + data.Image_Name))"
+                             alt="@data.Full_Name">
+                    </div>
+
+                        <div class="text-center p-4">
+                            <h5 class="mb-1">@data.Full_Name</h5>
+                            <small class="d-block mb-1">
+                                @Localizer["Department"]: @(data.Department?.Department_Name ?? "-")
+                            </small>
+                            <small class="d-block mb-1">
+                                @Localizer["Salary"]: @(data.Salary ?? 0) $
+                            </small>
+                            <small class="d-block">
+                                @(data.Is_Active? Localizer["EmployeeActive"] : Localizer["EmployeeInactive"])
+                            </small>
+                        </div>
+                    </div>
+                </div>
+                        }
+        </div>
+    </div>
+</div>
+<!-- Employees End -->
+<!-- Benefits Start -->
+<div class="container-xxl py-5 wow fadeInUp" data-wow-delay="0.1s">
+    <div class="container">
+        <div class="text-center">
+            <h6 class="section-title bg-white text-center text-primary px-3">
+                @Localizer["WhyChooseUs"]
+            </h6>
+            <h1 class="mb-5">@Localizer["Home_Benefits_MainTitle"]</h1>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+                <div class="testimonial-item text-center bg-light p-4 h-100">
+                    <i class="fa fa-user-shield fa-2x text-primary mb-3"></i>
+                    <h5>@Localizer["Benefit1Title"]</h5>
+                    <p class="mb-0">@Localizer["Benefit1Description"]</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="testimonial-item text-center bg-light p-4 h-100">
+                    <i class="fa fa-building fa-2x text-primary mb-3"></i>
+                    <h5>@Localizer["Benefit2Title"]</h5>
+                    <p class="mb-0">@Localizer["Benefit2Description"]</p>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="testimonial-item text-center bg-light p-4 h-100">
+                    <i class="fa fa-chart-line fa-2x text-primary mb-3"></i>
+                    <h5>@Localizer["Benefit3Title"]</h5>
+                    <p class="mb-0">@Localizer["Benefit3Description"]</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Benefits End -->

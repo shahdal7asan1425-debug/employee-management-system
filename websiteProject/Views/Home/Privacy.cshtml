@@ -1,0 +1,12 @@
+﻿@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResource> Localizer
+
+@{
+    ViewData["Title"] = Localizer["PrivacyPolicy_Title"];
+}
+
+<h1>@Localizer["PrivacyPolicy_Header"]</h1>
+
+<p>
+    @Localizer["PrivacyPolicy_Description"]
+</p>

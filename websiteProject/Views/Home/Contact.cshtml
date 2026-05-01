@@ -1,0 +1,117 @@
+﻿@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResource> Localizer
+
+@{
+    ViewData["Title"] = Localizer["Contact"];
+    Layout = "_Layout";
+}
+
+<!-- Contact Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+            <h6 class="section-title bg-white text-center text-primary px-3">
+                @Localizer["ContactUs"]
+            </h6>
+            <h1 class="mb-5">
+                @Localizer["Contact_Page_Header"]
+            </h1>
+        </div>
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <h5>@Localizer["Contact_GetInTouch_Title"]</h5>
+                <p class="mb-4">
+                    @Localizer["Contact_Form_InactiveText"]
+                    <a href="https://htmlcodex.com/contact-form">@Localizer["Contact_Form_DownloadNow"]</a>.
+                </p>
+                <div class="d-flex align-items-center mb-3">
+                    <div class="d-flex align-items-center justify-content-center flex-shrink-0 bg-primary" style="width: 50px; height: 50px;">
+                        <i class="fa fa-map-marker-alt text-white"></i>
+                    </div>
+                    <div class="ms-3">
+                        <h5 class="text-primary">@Localizer["Contact_Office_Title"]</h5>
+                        <p class="mb-0">@Localizer["Contact_Office_Address"]</p>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center mb-3">
+                    <div class="d-flex align-items-center justify-content-center flex-shrink-0 bg-primary" style="width: 50px; height: 50px;">
+                        <i class="fa fa-phone-alt text-white"></i>
+                    </div>
+                    <div class="ms-3">
+                        <h5 class="text-primary">@Localizer["Contact_Mobile_Title"]</h5>
+                        <p class="mb-0">+796058846</p>
+                    </div>
+                </div>
+                <div class="d-flex align-items-center">
+                    <div class="d-flex align-items-center justify-content-center flex-shrink-0 bg-primary" style="width: 50px; height: 50px;">
+                        <i class="fa fa-envelope-open text-white"></i>
+                    </div>
+                    <div class="ms-3">
+                        <h5 class="text-primary">@Localizer["Contact_Email_Title"]</h5>
+                        <p class="mb-0">shahdalhasan1425@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                <iframe class="w-100"
+                        style="height:250px; border:0; display:block;"
+                        src="https://www.google.com/maps/embed?pb=!1m26!1m12!1m3!1d3367.3814504208003!2d35.86299893798696!3d32.53247046789105!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m11!3e6!4m3!3m2!1d31.9455232!2d35.920281599999996!4m5!1s0x151c77c3b193a327%3A0xcf09ab93d5849182!2sRovan%20Academy%2C%20GVJ7%2BFHR%2C%20Irbid!3m2!1d32.5312473!2d35.8638939!5e0!3m2!1sen!2sjo!4v1770223857281!5m2!1sen!2sjo"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+            <div class="col-lg-4 col-md-12 wow fadeInUp" data-wow-delay="0.5s">
+                <form>
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <div class="form-floating">
+                                <input type="text"
+                                       class="form-control"
+                                       id="name"
+                                       placeholder="@(Localizer["Contact_Form_YourName"])">
+                                <label for="name">@Localizer["Contact_Form_YourName"]</label>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-floating">
+                                <input type="email"
+                                       class="form-control"
+                                       id="email"
+                                       placeholder="@(Localizer["Contact_Form_YourEmail"])">
+                                <label for="email">@Localizer["Contact_Form_YourEmail"]</label>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-floating">
+                                <input type="text"
+                                       class="form-control"
+                                       id="subject"
+                                       placeholder="@(Localizer["Contact_Form_Subject"])">
+                                <label for="subject">@Localizer["Contact_Form_Subject"]</label>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="form-floating">
+                                <textarea class="form-control"
+                                          placeholder="@(Localizer["Contact_Form_MessagePlaceholder"])"
+                                          id="message"
+                                          style="height: 150px"></textarea>
+                                <label for="message">@Localizer["Contact_Form_MessageLabel"]</label>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <button class="btn btn-primary w-100 py-3" type="submit">
+                                @Localizer["Contact_Form_SendButton"]
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- Contact End -->

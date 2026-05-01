@@ -1,0 +1,47 @@
+﻿@{
+    ViewData["Title"] = "Access Denied";
+}
+
+<!-- Header -->
+<div class="container-fluid bg-danger py-5 mb-5 page-header">
+    <div class="container py-5 text-center">
+        <h1 class="display-3 text-white">Access Denied</h1>
+        <p class="text-white mt-3">
+            You do not have permission to view this page
+        </p>
+    </div>
+</div>
+
+<!-- Content -->
+<div class="container text-center py-5">
+
+    <!-- Icon -->
+    <i class="bi bi-lock-fill display-1 text-danger mb-4"></i>
+
+    <h2 class="mb-3">Oops! Unauthorized Access</h2>
+
+    <p class="mb-4 text-muted">
+        This page is restricted. Please contact the administrator if you think this is a mistake.
+    </p>
+
+    <!-- Buttons -->
+    <div class="d-flex justify-content-center gap-3">
+
+        <!-- Home Button -->
+        <a asp-controller="Home"
+           asp-action="Index"
+           class="btn btn-primary rounded-pill px-4 py-2">
+            <i class="bi bi-house-door me-2"></i>
+            Go Home
+        </a>
+
+        <!-- Back Button -->
+        <button onclick="history.back()"
+                class="btn btn-outline-secondary rounded-pill px-4 py-2">
+            <i class="bi bi-arrow-left me-2"></i>
+            Go Back
+        </button>
+
+    </div>
+
+</div>

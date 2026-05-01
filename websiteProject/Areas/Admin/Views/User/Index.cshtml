@@ -1,0 +1,69 @@
+﻿@using Microsoft.AspNetCore.Identity
+@model List<IdentityUser>
+
+@{
+    ViewData["Title"] = "Users Management";
+}
+
+<div class="container mt-4">
+    <div class="mb-4">
+        <a class="btn btn-outline-dark shadow-sm"
+           asp-area="Admin"
+           asp-controller="User"
+           asp-action="CreateRole">
+            Create Role
+        </a>
+    </div>
+
+    <div class="card shadow-sm">
+        <div class="card-header bg-light">
+            <h5 class="mb-0 text-primary">
+                <i class="bi bi-people-fill me-2"></i>
+                Users List
+            </h5>
+        </div>
+
+        <div class="card-body">
+            <table class="table table-hover table-bordered align-middle">
+                <thead class="table-light">
+                    <tr>
+                        <th>Email</th>
+                        <th width="220">Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    @if (Model == null || !Model.Any())
+                    {
+                        <tr class="text-center">
+                            <td colspan="2" class="text-muted">No Users in System</td>
+                        </tr>
+                    }
+                    else
+                    {
+                        @foreach (var i in Model)
+                        {
+                            <tr>
+                                <td>
+                                    <i class="bi bi-envelope me-2 text-secondary"></i>
+                                    @i.Email
+                                </td>
+
+                                <td>
+                                    <a asp-area="Admin"
+                                       asp-controller="User"
+                                       asp-action="ManageRoles"
+                                       asp-route-id="@i.Id"
+                                       class="btn btn-outline-primary btn-sm">
+                                        <i class="fa fa-user-shield me-1"></i>
+                                        Manage Roles
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

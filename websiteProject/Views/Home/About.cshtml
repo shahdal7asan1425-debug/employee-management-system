@@ -1,0 +1,120 @@
+﻿@using Microsoft.Extensions.Localization
+@inject IStringLocalizer<SharedResource> Localizer
+
+@{
+    ViewData["Title"] = Localizer["About"];
+}
+
+<!-- Page Header Start -->
+<div class="container-fluid bg-primary py-5 mb-5 page-header">
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-10 text-center">
+                <h1 class="display-4 text-white animated slideInDown">
+                    @Localizer["AboutPageTitle"]
+                </h1>
+                <p class="text-white fs-5 mb-0">
+                    @Localizer["AboutPageSubtitle"]
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Page Header End -->
+<!-- About Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-5 align-items-center">
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="position-relative overflow-hidden rounded">
+                    <img class="img-fluid w-100" src="~/assets/img/myimg/aboutpic.jpg" alt="About System" style="min-height: 450px; object-fit: cover;">
+                </div>
+            </div>
+
+            <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
+                <h6 class="section-title bg-white text-start text-primary pe-3">
+                    @Localizer["AboutSystem"]
+                </h6>
+                <h1 class="mb-4">@Localizer["AboutMainTitle"]</h1>
+                <p class="mb-4">@Localizer["AboutText1"]</p>
+                <p class="mb-4">@Localizer["AboutText2"]</p>
+
+                <div class="row gy-2 gx-4 mb-4">
+                    <div class="col-sm-6">
+                        <p class="mb-0">
+                            <i class="fa fa-arrow-right text-primary me-2"></i>
+                            @Localizer["ManageEmployees"]
+                        </p>
+                    </div>
+                    <div class="col-sm-6">
+                        <p class="mb-0">
+                            <i class="fa fa-arrow-right text-primary me-2"></i>
+                            @Localizer["ManageDepartments"]
+                        </p>
+                    </div>
+                    <div class="col-sm-6">
+                        <p class="mb-0">
+                            <i class="fa fa-arrow-right text-primary me-2"></i>
+                            @Localizer["TrackActiveEmployees"]
+                        </p>
+                    </div>
+                    <div class="col-sm-6">
+                        <p class="mb-0">
+                            <i class="fa fa-arrow-right text-primary me-2"></i>
+                            @Localizer["RolePermissions"]
+                        </p>
+                    </div>
+                </div>
+
+                <a asp-controller="Home" asp-action="Contact" class="btn btn-primary py-3 px-5">
+                    @Localizer["Contact"]
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- About End -->
+<!-- Mission & Vision Start -->
+<div class="container-xxl py-5 bg-light">
+    <div class="container">
+        <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+            <h6 class="section-title bg-light text-center text-primary px-3">
+                @Localizer["WhyChooseUs"]
+            </h6>
+            <h1 class="mb-5">@Localizer["AboutMissionVisionTitle"]</h1>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="service-item text-center pt-3 h-100 bg-white">
+                    <div class="p-4">
+                        <i class="fa fa-users fa-3x text-primary mb-4"></i>
+                        <h5 class="mb-3">@Localizer["AboutCard1Title"]</h5>
+                        <p>@Localizer["AboutCard1Description"]</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="service-item text-center pt-3 h-100 bg-white">
+                    <div class="p-4">
+                        <i class="fa fa-building fa-3x text-primary mb-4"></i>
+                        <h5 class="mb-3">@Localizer["AboutCard2Title"]</h5>
+                        <p>@Localizer["AboutCard2Description"]</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-12 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="service-item text-center pt-3 h-100 bg-white">
+                    <div class="p-4">
+                        <i class="fa fa-chart-line fa-3x text-primary mb-4"></i>
+                        <h5 class="mb-3">@Localizer["AboutCard3Title"]</h5>
+                        <p>@Localizer["AboutCard3Description"]</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Mission & Vision End -->

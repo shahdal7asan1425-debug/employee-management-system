@@ -1,0 +1,30 @@
+﻿@model websiteProject.Models.RoleCreateVM
+
+@{
+    ViewData["Title"] = "Create Role";
+}
+
+<div class="card shadow-sm">
+    <div class="card-header bg-light">
+        <h5 class="mb-0 text-primary">Create Role</h5>
+    </div>
+
+    <div class="card-body">
+        <form asp-area="Admin" asp-controller="User" asp-action="CreateRole" method="post">
+            @Html.AntiForgeryToken()
+
+            <div class="mb-3">
+                <label asp-for="Role_Name" class="form-label"></label>
+                <input asp-for="Role_Name" class="form-control" />
+                <span asp-validation-for="Role_Name" class="text-danger"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Save</button>
+            <a asp-area="Admin" asp-controller="User" asp-action="Index" class="btn btn-secondary">Back</a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

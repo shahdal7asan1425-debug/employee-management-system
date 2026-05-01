@@ -1,0 +1,177 @@
+﻿@using websiteProject.Models
+@model List<Employee>
+
+@{
+    ViewData["Title"] = "Employees";
+}
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show mb-4" role="alert">
+        @TempData["SuccessMessage"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <div>
+        <h2 class="mb-1">Employees Management</h2>
+        <p class="text-muted mb-0">Manage employees, search, filter, edit and delete.</p>
+    </div>
+
+    <a asp-area="Admin"
+       asp-controller="Home"
+       asp-action="Create"
+       class="btn btn-primary">
+        <i class="fa fa-user-plus me-2"></i>Add Employee
+    </a>
+</div>
+
+<div class="row g-4 mb-4">
+    <div class="col-lg-3 col-md-6">
+        <div class="card shadow-sm border-0 h-100">
+            <div class="card-body text-center">
+                <i class="fa fa-users fa-2x text-primary mb-3"></i>
+                <h3 class="mb-1">@ViewBag.TotalEmployees</h3>
+                <p class="text-muted mb-0">Total Employees</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+        <div class="card shadow-sm border-0 h-100">
+            <div class="card-body text-center">
+                <i class="fa fa-user-check fa-2x text-success mb-3"></i>
+                <h3 class="mb-1">@ViewBag.ActiveEmployees</h3>
+                <p class="text-muted mb-0">Active Employees</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+        <div class="card shadow-sm border-0 h-100">
+            <div class="card-body text-center">
+                <i class="fa fa-user-times fa-2x text-danger mb-3"></i>
+                <h3 class="mb-1">@ViewBag.InactiveEmployees</h3>
+                <p class="text-muted mb-0">Inactive Employees</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+        <div class="card shadow-sm border-0 h-100">
+            <div class="card-body text-center">
+                <i class="fa fa-building fa-2x text-warning mb-3"></i>
+                <h3 class="mb-1">@ViewBag.TotalDepartments</h3>
+                <p class="text-muted mb-0">Total Departments</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<form method="get" asp-area="Admin" asp-controller="Home" asp-action="Index" class="row g-3 mb-4">
+    <div class="col-md-5">
+        <label class="form-label">Search by Name</label>
+        <input type="text" name="name" value="@Context.Request.Query["name"]" class="form-control" placeholder="Enter employee name" />
+    </div>
+
+    <div class="col-md-4">
+        <label class="form-label">Department</label>
+        <select name="Dep_Id" class="form-select" asp-items="@ViewBag.Dep">
+            <option value="">All Departments</option>
+        </select>
+    </div>
+
+    <div class="col-md-3 d-flex align-items-end gap-2">
+        <button type="submit" class="btn btn-dark w-100">
+            <i class="fa fa-search me-1"></i>Search
+        </button>
+
+        <a asp-area="Admin"
+           asp-controller="Home"
+           asp-action="Index"
+           class="btn btn-outline-secondary w-100">
+            Reset
+        </a>
+    </div>
+</form>
+
+<div class="card shadow-sm border-0">
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-bordered table-hover align-middle mb-0">
+                <thead class="table-light">
+                    <tr>
+                        <th width="80">Image</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Department</th>
+                        <th>Salary</th>
+                        <th>Status</th>
+                        <th width="180">Actions</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    @if (Model == null || !Model.Any())
+                    {
+                        <tr class="text-center">
+                            <td colspan="8" class="text-muted">No employees found.</td>
+                        </tr>
+                    }
+                    else
+                    {
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td>
+                                    <img src="@(string.IsNullOrWhiteSpace(item.Image_Name)
+                                                                                 ? Url.Content("~/assets/img/myimg/person.jpg")
+                                                                                 : Url.Content("~/Skin_Files/" + item.Image_Name))"
+                                 alt="@item.Full_Name"
+                                 style="width:60px;height:60px;object-fit:cover;border-radius:8px;" />
+                        </td>
+
+                                <td>@item.Full_Name</td>
+                                <td>@item.Email</td>
+                                <td>@item.Phone</td>
+                                <td>@(item.Department?.Department_Name ?? "-")</td>
+                                <td>@((item.Salary ?? 0).ToString("0.00"))</td>
+                                <td>
+                            @if (item.Is_Active)
+                                    {
+                                        <span class="badge bg-success">Active</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-danger">Inactive</span>
+                                    }
+                                </td>
+                                <td>
+                                    <div class="d-flex gap-2">
+                                        <a asp-area="Admin"
+                                           asp-controller="Home"
+                                           asp-action="Edit"
+                                           asp-route-id="@item.Employee_ID"
+                                           class="btn btn-sm btn-outline-primary">
+                                            <i class="fa fa-edit me-1"></i>Edit
+                                        </a>
+
+                                        <a asp-area="Admin"
+                                           asp-controller="Home"
+                                           asp-action="Delete"
+                                           asp-route-id="@item.Employee_ID"
+                                           class="btn btn-sm btn-outline-danger">
+                                            <i class="fa fa-trash me-1"></i>Delete
+                                        </a>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,428 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+
+	<data name="Loading" xml:space="preserve">
+    <value>Loading...</value>
+  </data>
+
+	<data name="SiteName" xml:space="preserve">
+    <value>Employee Management System</value>
+  </data>
+
+	<data name="Home" xml:space="preserve">
+    <value>Home</value>
+  </data>
+
+	<data name="About" xml:space="preserve">
+    <value>About</value>
+  </data>
+
+	<data name="Contact" xml:space="preserve">
+    <value>Contact</value>
+  </data>
+
+	<data name="Employees" xml:space="preserve">
+    <value>Employees</value>
+  </data>
+
+	<data name="Departments" xml:space="preserve">
+    <value>Departments</value>
+  </data>
+
+	<data name="Attendance" xml:space="preserve">
+    <value>Attendance</value>
+  </data>
+
+	<data name="Leaves" xml:space="preserve">
+    <value>Leaves</value>
+  </data>
+
+	<data name="Salaries" xml:space="preserve">
+    <value>Salaries</value>
+  </data>
+
+	<data name="Users" xml:space="preserve">
+    <value>Users</value>
+  </data>
+
+	<data name="AdminPanel" xml:space="preserve">
+    <value>Admin Panel</value>
+  </data>
+
+	<data name="Login" xml:space="preserve">
+    <value>Login</value>
+  </data>
+
+	<data name="Logout" xml:space="preserve">
+    <value>Logout</value>
+  </data>
+
+	<data name="ReadMore" xml:space="preserve">
+    <value>Read More</value>
+  </data>
+
+	<data name="QuickLinkTitle" xml:space="preserve">
+    <value>Quick Links</value>
+  </data>
+
+	<data name="AboutUs" xml:space="preserve">
+    <value>About Us</value>
+  </data>
+
+	<data name="ContactUs" xml:space="preserve">
+    <value>Contact Us</value>
+  </data>
+
+	<data name="PrivacyPolicy" xml:space="preserve">
+    <value>Privacy Policy</value>
+  </data>
+
+	<data name="ContactTitle" xml:space="preserve">
+    <value>Contact Information</value>
+  </data>
+
+	<data name="AddressCity" xml:space="preserve">
+    <value>Irbid</value>
+  </data>
+
+	<data name="AllRightsReserved" xml:space="preserve">
+    <value>All Rights Reserved.</value>
+  </data>
+
+	<data name="Help" xml:space="preserve">
+    <value>Help</value>
+  </data>
+
+	<data name="SystemTitle" xml:space="preserve">
+    <value>About the System</value>
+  </data>
+
+	<data name="SystemDescription" xml:space="preserve">
+    <value>An integrated system for managing employees, departments, attendance, leaves, salaries, and permissions within the organization.</value>
+  </data>
+
+	<data name="Home_Carousel_SubTitle" xml:space="preserve">
+    <value>Employee Management System</value>
+  </data>
+
+	<data name="Home_Carousel_MainTitle" xml:space="preserve">
+    <value>Integrated Management for Employees and Departments</value>
+  </data>
+
+	<data name="Home_Carousel_SecondTitle" xml:space="preserve">
+    <value>Track Attendance, Leaves, and Salaries Easily</value>
+  </data>
+
+	<data name="Home_Carousel_Description" xml:space="preserve">
+    <value>A complete administrative platform that helps you manage employees and organize operational data efficiently.</value>
+  </data>
+
+	<data name="ViewEmployees" xml:space="preserve">
+    <value>View Employees</value>
+  </data>
+
+	<data name="ViewDepartments" xml:space="preserve">
+    <value>View Departments</value>
+  </data>
+
+	<data name="ViewAttendance" xml:space="preserve">
+    <value>View Attendance</value>
+  </data>
+
+	<data name="ViewLeaves" xml:space="preserve">
+    <value>View Leaves</value>
+  </data>
+
+	<data name="Home_Service_Employees_Description" xml:space="preserve">
+    <value>Manage employee records with easy add and edit operations.</value>
+  </data>
+
+	<data name="Home_Service_Departments_Description" xml:space="preserve">
+    <value>Organize departments and connect employees to the company structure.</value>
+  </data>
+
+	<data name="Home_Service_Attendance_Description" xml:space="preserve">
+    <value>Track attendance and departure accurately every day.</value>
+  </data>
+
+	<data name="Home_Service_Salaries_Description" xml:space="preserve">
+    <value>Manage salaries and financial records clearly.</value>
+  </data>
+
+	<data name="AboutSystem" xml:space="preserve">
+    <value>About the System</value>
+  </data>
+
+	<data name="Home_About_MainTitle" xml:space="preserve">
+    <value>A Complete Solution for Employee Management</value>
+  </data>
+
+	<data name="Home_About_Paragraph1" xml:space="preserve">
+    <value>The system provides flexible tools for managing employees, departments, attendance, leaves, and salaries.</value>
+  </data>
+
+	<data name="Home_About_Paragraph2" xml:space="preserve">
+    <value>It helps management organize records and make decisions quickly in a professional work environment.</value>
+  </data>
+
+	<data name="ManageEmployees" xml:space="preserve">
+    <value>Manage Employees</value>
+  </data>
+
+	<data name="ManageDepartments" xml:space="preserve">
+    <value>Manage Departments</value>
+  </data>
+
+	<data name="TrackAttendance" xml:space="preserve">
+    <value>Track Attendance</value>
+  </data>
+
+	<data name="ManageLeaves" xml:space="preserve">
+    <value>Manage Leaves</value>
+  </data>
+
+	<data name="ManageSalaries" xml:space="preserve">
+    <value>Manage Salaries</value>
+  </data>
+
+	<data name="RolePermissions" xml:space="preserve">
+    <value>Manage Users and Permissions</value>
+  </data>
+
+	<data name="Statistics" xml:space="preserve">
+    <value>Statistics</value>
+  </data>
+
+	<data name="Home_Statistics_MainTitle" xml:space="preserve">
+    <value>System Overview</value>
+  </data>
+
+	<data name="TotalEmployees" xml:space="preserve">
+    <value>Total Employees</value>
+  </data>
+
+	<data name="TotalDepartments" xml:space="preserve">
+    <value>Total Departments</value>
+  </data>
+
+	<data name="PresentToday" xml:space="preserve">
+    <value>Present Today</value>
+  </data>
+
+	<data name="EmployeesOnLeave" xml:space="preserve">
+    <value>On Leave</value>
+  </data>
+
+	<data name="DepartmentsCountValue" xml:space="preserve">
+    <value>8</value>
+  </data>
+
+	<data name="PresentTodayValue" xml:space="preserve">
+    <value>24</value>
+  </data>
+
+	<data name="LeavesCountValue" xml:space="preserve">
+    <value>3</value>
+  </data>
+
+	<data name="Home_Employees_MainTitle" xml:space="preserve">
+    <value>Employees List</value>
+  </data>
+
+	<data name="Department" xml:space="preserve">
+    <value>Department</value>
+  </data>
+
+	<data name="Salary" xml:space="preserve">
+    <value>Salary</value>
+  </data>
+
+	<data name="WhyChooseUs" xml:space="preserve">
+    <value>System Benefits</value>
+  </data>
+
+	<data name="Home_Benefits_MainTitle" xml:space="preserve">
+    <value>Why Choose the Employee Management System?</value>
+  </data>
+
+	<data name="Benefit1Title" xml:space="preserve">
+    <value>Secure Management</value>
+  </data>
+
+	<data name="Benefit1Description" xml:space="preserve">
+    <value>Organize employee and user data in a secure and clear way.</value>
+  </data>
+
+	<data name="Benefit2Title" xml:space="preserve">
+    <value>Save Time</value>
+  </data>
+
+	<data name="Benefit2Description" xml:space="preserve">
+    <value>Speed up daily administrative processes such as attendance and leaves.</value>
+  </data>
+
+	<data name="Benefit3Title" xml:space="preserve">
+    <value>Better Monitoring</value>
+  </data>
+
+	<data name="Benefit3Description" xml:space="preserve">
+    <value>Get a clearer view of employees, departments, and important data.</value>
+  </data>
+
+	<data name="Contact_Page_Header" xml:space="preserve">
+    <value>Contact Us</value>
+  </data>
+
+	<data name="Contact_GetInTouch_Title" xml:space="preserve">
+    <value>Get In Touch</value>
+  </data>
+
+	<data name="Contact_Form_InactiveText" xml:space="preserve">
+    <value>Please contact the administration for any inquiry or issue related to the employee management system.</value>
+  </data>
+
+	<data name="Contact_Form_DownloadNow" xml:space="preserve">
+    <value>Contact Now</value>
+  </data>
+
+	<data name="Contact_Office_Title" xml:space="preserve">
+    <value>Office</value>
+  </data>
+
+	<data name="Contact_Office_Address" xml:space="preserve">
+    <value>Irbid - Allawazem street</value>
+  </data>
+
+	<data name="Contact_Mobile_Title" xml:space="preserve">
+    <value>Mobile</value>
+  </data>
+
+	<data name="Contact_Email_Title" xml:space="preserve">
+    <value>Email</value>
+  </data>
+
+	<data name="Contact_Form_YourName" xml:space="preserve">
+    <value>Your Name</value>
+  </data>
+
+	<data name="Contact_Form_YourEmail" xml:space="preserve">
+    <value>Your Email</value>
+  </data>
+
+	<data name="Contact_Form_Subject" xml:space="preserve">
+    <value>Subject</value>
+  </data>
+
+	<data name="Contact_Form_MessagePlaceholder" xml:space="preserve">
+    <value>Leave your message here</value>
+  </data>
+
+	<data name="Contact_Form_MessageLabel" xml:space="preserve">
+    <value>Message</value>
+  </data>
+
+	<data name="Contact_Form_SendButton" xml:space="preserve">
+    <value>Send Message</value>
+  </data>
+
+	<data name="PageNotFound_Title" xml:space="preserve">
+    <value>Page Not Found</value>
+  </data>
+
+	<data name="PageNotFound_Header" xml:space="preserve">
+    <value>Page Not Found</value>
+  </data>
+
+	<data name="PageNotFound_Description" xml:space="preserve">
+    <value>The page you are looking for does not exist or may have been moved.</value>
+  </data>
+
+	<data name="PageNotFound_GoHome" xml:space="preserve">
+    <value>Go Back To Home</value>
+  </data>
+
+	<data name="PrivacyPolicy_Title" xml:space="preserve">
+    <value>Privacy Policy</value>
+  </data>
+
+	<data name="PrivacyPolicy_Header" xml:space="preserve">
+    <value>Privacy Policy</value>
+  </data>
+
+	<data name="PrivacyPolicy_Description" xml:space="preserve">
+    <value>This page contains the privacy policy of the employee management system.</value>
+  </data>
+
+	<data name="Privacy" xml:space="preserve">
+    <value>Privacy</value>
+  </data>
+
+	<data name="English" xml:space="preserve">
+    <value>English</value>
+  </data>
+	<data name="ActiveEmployees" xml:space="preserve">
+  <value>Active Employees</value>
+</data>
+	<data name="InactiveEmployees" xml:space="preserve">
+  <value>Inactive Employees</value>
+</data>
+	<data name="EmployeeActive" xml:space="preserve">
+  <value>Active</value>
+</data>
+	<data name="EmployeeInactive" xml:space="preserve">
+  <value>Inactive</value>
+</data>
+	<data name="AboutPageTitle" xml:space="preserve">
+  <value>About Us</value>
+</data>
+	<data name="AboutPageSubtitle" xml:space="preserve">
+  <value>Learn more about the employee management system</value>
+</data>
+	<data name="AboutMainTitle" xml:space="preserve">
+  <value>A Practical System for Employee Management</value>
+</data>
+	<data name="AboutText1" xml:space="preserve">
+  <value>This system helps organizations manage employees, departments, and user roles in one organized place.</value>
+</data>
+	<data name="AboutText2" xml:space="preserve">
+  <value>It provides a practical environment for tracking employee data, organizing departments, and improving administrative work efficiency.</value>
+</data>
+	<data name="AboutMissionVisionTitle" xml:space="preserve">
+  <value>What the System Provides</value>
+</data>
+	<data name="AboutCard1Title" xml:space="preserve">
+  <value>Employee Management</value>
+</data>
+	<data name="AboutCard1Description" xml:space="preserve">
+  <value>Add, edit, and manage employee records in a clear and organized way.</value>
+</data>
+	<data name="AboutCard2Title" xml:space="preserve">
+  <value>Department Organization</value>
+</data>
+	<data name="AboutCard2Description" xml:space="preserve">
+  <value>Assign employees to departments and keep the company structure organized.</value>
+</data>
+	<data name="AboutCard3Title" xml:space="preserve">
+  <value>Better Monitoring</value>
+</data>
+	<data name="AboutCard3Description" xml:space="preserve">
+  <value>Track active and inactive employees and support better administrative decisions.</value>
+</data>
+	<data name="TrackActiveEmployees" xml:space="preserve">
+  <value>Track Active Employees</value>
+</data>
+	<data name="Home_Service_ActiveEmployees_Description" xml:space="preserve">
+  <value>Monitor active employees and follow their current status.</value>
+</data>
+	<data name="Benefit2Title" xml:space="preserve">
+  <value>Department Organization</value>
+</data>
+	<data name="Benefit2Description" xml:space="preserve">
+  <value>Organize employees clearly inside departments and administrative structure.</value>
+</data>
+
+	<data name="Arabic" xml:space="preserve">
+    <value>Arabic</value>
+  </data>
+
+</root>

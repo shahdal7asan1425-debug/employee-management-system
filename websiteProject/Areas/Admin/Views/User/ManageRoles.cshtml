@@ -1,0 +1,43 @@
+﻿@model websiteProject.Models.UserRoleVM
+
+@{
+    ViewData["Title"] = "Manage Roles";
+}
+
+<div class="card shadow-sm">
+    <div class="card-header bg-light">
+        <h5 class="mb-0 text-primary">Manage Roles</h5>
+    </div>
+
+    <div class="card-body">
+        <form asp-area="Admin" asp-controller="User" asp-action="ManageRoles" method="post">
+            @Html.AntiForgeryToken()
+
+            <input type="hidden" asp-for="UserID" />
+            <input type="hidden" asp-for="Email" />
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Email</label>
+                <input class="form-control" value="@Model.Email" readonly />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label fw-bold">Roles</label>
+
+                @for (int i = 0; i < Model.Roles.Count; i++)
+                {
+                    <div class="form-check mb-2">
+                        <input type="hidden" asp-for="Roles[i].RoleName" />
+                        <input class="form-check-input" asp-for="Roles[i].IsSelected" />
+                        <label class="form-check-label" asp-for="Roles[i].IsSelected">
+                            @Model.Roles[i].RoleName
+                        </label>
+                    </div>
+                }
+            </div>
+
+            <button type="submit" class="btn btn-primary">Save Changes</button>
+            <a asp-area="Admin" asp-controller="User" asp-action="Index" class="btn btn-secondary">Back</a>
+        </form>
+    </div>
+</div>

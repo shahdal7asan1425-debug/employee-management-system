@@ -1,0 +1,38 @@
+﻿@using websiteProject.Models
+
+@{
+    ViewData["Title"] = "show Emp_Api";
+}
+
+@model List<EmployeeVM>
+
+<h2>Employee from Api</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var data in Model)
+        {
+            <tr>
+                <td>@data.Employee_Id</td>
+                <td>@data.Name</td>
+                <td>@data.Jop_Description</td>
+                <td>
+                    <form asp-action="Delete"
+                          method="post"
+                          onsubmit="return confirm('Are you sure to delete this?')">
+                        <input type="hidden" name="id" value="@data.Employee_Id" />
+                        <button type="submit" class="btn btn-danger btn-sm">Delete</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

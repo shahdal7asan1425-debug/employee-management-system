@@ -1,0 +1,79 @@
+﻿@{
+    ViewData["Title"] = "Salary Operation";
+}
+
+@model EmployeeSalaryOperationVM
+
+<div class="container mt-5" style="max-width:500px;">
+
+    <h4 class="mb-4 text-center">Salary Operation</h4>
+
+    <form method="post" class="border rounded p-4 bg-light">
+        @Html.AntiForgeryToken()
+
+        <!-- Employee -->
+        <div class="mb-3">
+            <label class="form-label">Employee</label>
+            <select asp-for="Employee_ID"
+                    asp-items="@ViewBag.Employees"
+                    class="form-select">
+                <option value="">-- Select Employee --</option>
+            </select>
+            <span asp-validation-for="Employee_ID" class="text-danger"></span>
+        </div>
+
+        <!-- Bonus -->
+        <div class="mb-3">
+            <label class="form-label">Bonus</label>
+            <input asp-for="Bonus"
+                   type="number"
+                   step="0.01"
+                   class="form-control" />
+            <span asp-validation-for="Bonus" class="text-danger"></span>
+        </div>
+
+        <!-- Deduction -->
+        <div class="mb-3">
+            <label class="form-label">Deduction</label>
+            <input asp-for="Deduction"
+                   type="number"
+                   step="0.01"
+                   class="form-control" />
+            <span asp-validation-for="Deduction" class="text-danger"></span>
+        </div>
+
+        @if (Model != null && Model.Current_Salary > 0)
+        {
+            <div class="border-top pt-3 mt-3">
+
+                <p><strong>Employee:</strong> @Model.Employee_Name</p>
+                <p><strong>Current Salary:</strong> @Model.Current_Salary.ToString("0.00")</p>
+                <p><strong>Final Salary:</strong> @Model.FinalSalary.ToString("0.00")</p>
+
+                <input type="hidden" asp-for="Employee_ID" />
+                <input type="hidden" asp-for="Current_Salary" />
+            </div>
+        }
+
+        <div class="d-flex justify-content-between mt-4">
+
+            <button type="submit"
+                    formaction="@Url.Action("Preview", "SalaryOperation", new { area = "Admin" })"
+                    class="btn btn-outline-secondary">
+                Preview
+            </button>
+
+            @if (Model != null && Model.Current_Salary > 0)
+            {
+                <button type="submit"
+                        formaction="@Url.Action("Confirm", "SalaryOperation", new { area = "Admin" })"
+                        class="btn btn-success">
+                    Confirm
+                </button>
+            }
+
+        </div>
+
+    </form>
+
+</div>

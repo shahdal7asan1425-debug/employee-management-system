@@ -1,0 +1,81 @@
+﻿@model websiteProject.Models.VW_Login
+
+@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="container d-flex justify-content-center align-items-center"
+     style="min-height:90vh;">
+
+    <div class="card shadow-lg border-0 rounded-4 p-4"
+         style="width: 420px;">
+
+        <div class="text-center mb-4">
+            <h3 class="fw-bold">Welcome Back</h3>
+            <p class="text-muted">Login to your account</p>
+        </div>
+
+        <form asp-action="Login"
+              asp-controller="User"
+              method="post">
+
+            @Html.AntiForgeryToken()
+
+            <div asp-validation-summary="ModelOnly"
+                 class="text-danger mb-3"></div>
+
+            <!-- Email -->
+            <div class="mb-3">
+                <label asp-for="User_Email" class="form-label"></label>
+
+                <input asp-for="User_Email"
+                       class="form-control"
+                       placeholder="Enter Email" />
+
+                <span asp-validation-for="User_Email"
+                      class="text-danger"></span>
+            </div>
+
+            <!-- Password -->
+            <div class="mb-4">
+                <label asp-for="User_Password" class="form-label"></label>
+
+                <input asp-for="User_Password"
+                       class="form-control"
+                       placeholder="Enter Password" />
+
+                <span asp-validation-for="User_Password"
+                      class="text-danger"></span>
+            </div>
+
+            <!-- Submit -->
+            <div class="d-grid">
+                <button type="submit"
+                        class="btn btn-primary rounded-3">
+                    Login
+                </button>
+                <br />
+            </div>
+
+        </form>
+
+        <div class="text-center mt-3">
+            <small>
+                Don't have an account?
+                <a asp-action="Register"
+                   asp-controller="User"
+                   class="text-decoration-none">
+                    Register here
+                </a>
+            </small>
+        </div>
+
+    </div>
+
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

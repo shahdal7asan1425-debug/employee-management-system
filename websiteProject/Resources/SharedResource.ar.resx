@@ -1,0 +1,428 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+
+	<data name="Loading" xml:space="preserve">
+    <value>جارٍ التحميل...</value>
+  </data>
+
+	<data name="SiteName" xml:space="preserve">
+    <value>نظام إدارة الموظفين</value>
+  </data>
+
+	<data name="Home" xml:space="preserve">
+    <value>الرئيسية</value>
+  </data>
+
+	<data name="About" xml:space="preserve">
+    <value>من نحن</value>
+  </data>
+
+	<data name="Contact" xml:space="preserve">
+    <value>اتصل بنا</value>
+  </data>
+
+	<data name="Employees" xml:space="preserve">
+    <value>الموظفون</value>
+  </data>
+
+	<data name="Departments" xml:space="preserve">
+    <value>الأقسام</value>
+  </data>
+
+	<data name="Attendance" xml:space="preserve">
+    <value>الحضور</value>
+  </data>
+
+	<data name="Leaves" xml:space="preserve">
+    <value>الإجازات</value>
+  </data>
+
+	<data name="Salaries" xml:space="preserve">
+    <value>الرواتب</value>
+  </data>
+
+	<data name="Users" xml:space="preserve">
+    <value>المستخدمون</value>
+  </data>
+
+	<data name="AdminPanel" xml:space="preserve">
+    <value>لوحة الإدارة</value>
+  </data>
+
+	<data name="Login" xml:space="preserve">
+    <value>تسجيل الدخول</value>
+  </data>
+
+	<data name="Logout" xml:space="preserve">
+    <value>تسجيل الخروج</value>
+  </data>
+
+	<data name="ReadMore" xml:space="preserve">
+    <value>اقرأ المزيد</value>
+  </data>
+
+	<data name="QuickLinkTitle" xml:space="preserve">
+    <value>روابط سريعة</value>
+  </data>
+
+	<data name="AboutUs" xml:space="preserve">
+    <value>من نحن</value>
+  </data>
+
+	<data name="ContactUs" xml:space="preserve">
+    <value>اتصل بنا</value>
+  </data>
+
+	<data name="PrivacyPolicy" xml:space="preserve">
+    <value>سياسة الخصوصية</value>
+  </data>
+
+	<data name="ContactTitle" xml:space="preserve">
+    <value>معلومات التواصل</value>
+  </data>
+
+	<data name="AddressCity" xml:space="preserve">
+    <value>إربد</value>
+  </data>
+
+	<data name="AllRightsReserved" xml:space="preserve">
+    <value>جميع الحقوق محفوظة.</value>
+  </data>
+
+	<data name="Help" xml:space="preserve">
+    <value>مساعدة</value>
+  </data>
+
+	<data name="SystemTitle" xml:space="preserve">
+    <value>عن النظام</value>
+  </data>
+
+	<data name="SystemDescription" xml:space="preserve">
+    <value>نظام متكامل لإدارة الموظفين والأقسام والحضور والإجازات والرواتب والصلاحيات داخل المؤسسة.</value>
+  </data>
+
+	<data name="Home_Carousel_SubTitle" xml:space="preserve">
+    <value>نظام إدارة الموظفين</value>
+  </data>
+
+	<data name="Home_Carousel_MainTitle" xml:space="preserve">
+    <value>إدارة متكاملة لبيانات الموظفين والأقسام</value>
+  </data>
+
+	<data name="Home_Carousel_SecondTitle" xml:space="preserve">
+    <value>تابع الحضور والإجازات والرواتب بسهولة</value>
+  </data>
+
+	<data name="Home_Carousel_Description" xml:space="preserve">
+    <value>منصة إدارية متكاملة تساعدك على إدارة الموظفين وتنظيم البيانات والعمليات الإدارية بكفاءة.</value>
+  </data>
+
+	<data name="ViewEmployees" xml:space="preserve">
+    <value>عرض الموظفين</value>
+  </data>
+
+	<data name="ViewDepartments" xml:space="preserve">
+    <value>عرض الأقسام</value>
+  </data>
+
+	<data name="ViewAttendance" xml:space="preserve">
+    <value>عرض الحضور</value>
+  </data>
+
+	<data name="ViewLeaves" xml:space="preserve">
+    <value>عرض الإجازات</value>
+  </data>
+
+	<data name="Home_Service_Employees_Description" xml:space="preserve">
+    <value>إدارة بيانات الموظفين وإضافة وتعديل السجلات بسهولة.</value>
+  </data>
+
+	<data name="Home_Service_Departments_Description" xml:space="preserve">
+    <value>تنظيم الأقسام وربط الموظفين بالهيكل الإداري.</value>
+  </data>
+
+	<data name="Home_Service_Attendance_Description" xml:space="preserve">
+    <value>متابعة الحضور والانصراف بشكل يومي ودقيق.</value>
+  </data>
+
+	<data name="Home_Service_Salaries_Description" xml:space="preserve">
+    <value>إدارة الرواتب والمستحقات المالية بوضوح.</value>
+  </data>
+
+	<data name="AboutSystem" xml:space="preserve">
+    <value>عن النظام</value>
+  </data>
+
+	<data name="Home_About_MainTitle" xml:space="preserve">
+    <value>حل عملي ومتكامل لإدارة شؤون الموظفين</value>
+  </data>
+
+	<data name="Home_About_Paragraph1" xml:space="preserve">
+    <value>يوفر النظام أدوات مرنة لإدارة الموظفين والأقسام والحضور والإجازات والرواتب داخل المؤسسة.</value>
+  </data>
+
+	<data name="Home_About_Paragraph2" xml:space="preserve">
+    <value>يساعد النظام الإدارة على تنظيم البيانات واتخاذ القرارات بسرعة وكفاءة ضمن بيئة عمل احترافية.</value>
+  </data>
+
+	<data name="ManageEmployees" xml:space="preserve">
+    <value>إدارة الموظفين</value>
+  </data>
+
+	<data name="ManageDepartments" xml:space="preserve">
+    <value>إدارة الأقسام</value>
+  </data>
+
+	<data name="TrackAttendance" xml:space="preserve">
+    <value>متابعة الحضور والانصراف</value>
+  </data>
+
+	<data name="ManageLeaves" xml:space="preserve">
+    <value>إدارة الإجازات</value>
+  </data>
+
+	<data name="ManageSalaries" xml:space="preserve">
+    <value>إدارة الرواتب</value>
+  </data>
+
+	<data name="RolePermissions" xml:space="preserve">
+    <value>إدارة المستخدمين والصلاحيات</value>
+  </data>
+
+	<data name="Statistics" xml:space="preserve">
+    <value>إحصائيات</value>
+  </data>
+
+	<data name="Home_Statistics_MainTitle" xml:space="preserve">
+    <value>نظرة عامة على النظام</value>
+  </data>
+
+	<data name="TotalEmployees" xml:space="preserve">
+    <value>إجمالي الموظفين</value>
+  </data>
+
+	<data name="TotalDepartments" xml:space="preserve">
+    <value>إجمالي الأقسام</value>
+  </data>
+
+	<data name="PresentToday" xml:space="preserve">
+    <value>الحضور اليوم</value>
+  </data>
+
+	<data name="EmployeesOnLeave" xml:space="preserve">
+    <value>في إجازة</value>
+  </data>
+
+	<data name="DepartmentsCountValue" xml:space="preserve">
+    <value>8</value>
+  </data>
+
+	<data name="PresentTodayValue" xml:space="preserve">
+    <value>24</value>
+  </data>
+
+	<data name="LeavesCountValue" xml:space="preserve">
+    <value>3</value>
+  </data>
+
+	<data name="Home_Employees_MainTitle" xml:space="preserve">
+    <value>قائمة الموظفين</value>
+  </data>
+
+	<data name="Department" xml:space="preserve">
+    <value>القسم</value>
+  </data>
+
+	<data name="Salary" xml:space="preserve">
+    <value>الراتب</value>
+  </data>
+
+	<data name="WhyChooseUs" xml:space="preserve">
+    <value>مميزات النظام</value>
+  </data>
+
+	<data name="Home_Benefits_MainTitle" xml:space="preserve">
+    <value>لماذا تختار نظام إدارة الموظفين؟</value>
+  </data>
+
+	<data name="Benefit1Title" xml:space="preserve">
+    <value>إدارة آمنة</value>
+  </data>
+
+	<data name="Benefit1Description" xml:space="preserve">
+    <value>تنظيم بيانات الموظفين والمستخدمين بطريقة آمنة وواضحة.</value>
+  </data>
+
+	<data name="Benefit2Title" xml:space="preserve">
+    <value>توفير الوقت</value>
+  </data>
+
+	<data name="Benefit2Description" xml:space="preserve">
+    <value>تسريع العمليات الإدارية اليومية مثل الحضور والإجازات.</value>
+  </data>
+
+	<data name="Benefit3Title" xml:space="preserve">
+    <value>متابعة أفضل</value>
+  </data>
+
+	<data name="Benefit3Description" xml:space="preserve">
+    <value>رؤية أوضح للموظفين والأقسام والبيانات المهمة.</value>
+  </data>
+
+	<data name="Contact_Page_Header" xml:space="preserve">
+    <value>اتصل بنا</value>
+  </data>
+
+	<data name="Contact_GetInTouch_Title" xml:space="preserve">
+    <value>تواصل معنا</value>
+  </data>
+
+	<data name="Contact_Form_InactiveText" xml:space="preserve">
+    <value>يرجى التواصل مع الإدارة في حال وجود أي استفسار أو مشكلة متعلقة بنظام إدارة الموظفين.</value>
+  </data>
+
+	<data name="Contact_Form_DownloadNow" xml:space="preserve">
+    <value>تواصل الآن</value>
+  </data>
+
+	<data name="Contact_Office_Title" xml:space="preserve">
+    <value>المكتب</value>
+  </data>
+
+	<data name="Contact_Office_Address" xml:space="preserve">
+    <value>إربد - شارع اللوازم</value>
+  </data>
+
+	<data name="Contact_Mobile_Title" xml:space="preserve">
+    <value>الهاتف</value>
+  </data>
+
+	<data name="Contact_Email_Title" xml:space="preserve">
+    <value>البريد الإلكتروني</value>
+  </data>
+
+	<data name="Contact_Form_YourName" xml:space="preserve">
+    <value>الاسم</value>
+  </data>
+
+	<data name="Contact_Form_YourEmail" xml:space="preserve">
+    <value>البريد الإلكتروني</value>
+  </data>
+
+	<data name="Contact_Form_Subject" xml:space="preserve">
+    <value>الموضوع</value>
+  </data>
+
+	<data name="Contact_Form_MessagePlaceholder" xml:space="preserve">
+    <value>اكتب رسالتك هنا</value>
+  </data>
+
+	<data name="Contact_Form_MessageLabel" xml:space="preserve">
+    <value>الرسالة</value>
+  </data>
+
+	<data name="Contact_Form_SendButton" xml:space="preserve">
+    <value>إرسال الرسالة</value>
+  </data>
+
+	<data name="PageNotFound_Title" xml:space="preserve">
+    <value>الصفحة غير موجودة</value>
+  </data>
+
+	<data name="PageNotFound_Header" xml:space="preserve">
+    <value>الصفحة غير موجودة</value>
+  </data>
+
+	<data name="PageNotFound_Description" xml:space="preserve">
+    <value>الصفحة التي تبحث عنها غير موجودة أو ربما تم نقلها.</value>
+  </data>
+
+	<data name="PageNotFound_GoHome" xml:space="preserve">
+    <value>العودة إلى الرئيسية</value>
+  </data>
+
+	<data name="PrivacyPolicy_Title" xml:space="preserve">
+    <value>سياسة الخصوصية</value>
+  </data>
+
+	<data name="PrivacyPolicy_Header" xml:space="preserve">
+    <value>سياسة الخصوصية</value>
+  </data>
+
+	<data name="PrivacyPolicy_Description" xml:space="preserve">
+    <value>تحتوي هذه الصفحة على سياسة الخصوصية الخاصة بنظام إدارة الموظفين.</value>
+  </data>
+
+	<data name="Privacy" xml:space="preserve">
+    <value>الخصوصية</value>
+  </data>
+	<data name="ActiveEmployees" xml:space="preserve">
+  <value>الموظفون النشطون</value>
+</data>
+	<data name="InactiveEmployees" xml:space="preserve">
+  <value>الموظفون غير النشطين</value>
+</data>
+	<data name="EmployeeActive" xml:space="preserve">
+  <value>نشط</value>
+</data>
+
+	<data name="AboutPageTitle" xml:space="preserve">
+  <value>من نحن</value>
+</data>
+	<data name="AboutPageSubtitle" xml:space="preserve">
+  <value>تعرّف أكثر على نظام إدارة الموظفين</value>
+</data>
+	<data name="AboutMainTitle" xml:space="preserve">
+  <value>نظام عملي لإدارة الموظفين</value>
+</data>
+	<data name="AboutText1" xml:space="preserve">
+  <value>يساعد هذا النظام المؤسسات على إدارة الموظفين والأقسام وصلاحيات المستخدمين في مكان واحد ومنظم.</value>
+</data>
+	<data name="AboutText2" xml:space="preserve">
+  <value>يوفر بيئة عملية لمتابعة بيانات الموظفين وتنظيم الأقسام وتحسين كفاءة العمل الإداري.</value>
+</data>
+	<data name="AboutMissionVisionTitle" xml:space="preserve">
+  <value>ما الذي يقدمه النظام</value>
+</data>
+	<data name="AboutCard1Title" xml:space="preserve">
+  <value>إدارة الموظفين</value>
+</data>
+	<data name="AboutCard1Description" xml:space="preserve">
+  <value>إضافة وتعديل وإدارة بيانات الموظفين بطريقة واضحة ومنظمة.</value>
+</data>
+	<data name="AboutCard2Title" xml:space="preserve">
+  <value>تنظيم الأقسام</value>
+</data>
+	<data name="AboutCard2Description" xml:space="preserve">
+  <value>توزيع الموظفين على الأقسام والمحافظة على هيكل إداري منظم.</value>
+</data>
+	<data name="AboutCard3Title" xml:space="preserve">
+  <value>متابعة أفضل</value>
+</data>
+	<data name="AboutCard3Description" xml:space="preserve">
+  <value>متابعة الموظفين النشطين وغير النشطين ودعم القرارات الإدارية بشكل أفضل.</value>
+</data>
+	<data name="EmployeeInactive" xml:space="preserve">
+  <value>غير نشط</value>
+</data>
+	<data name="TrackActiveEmployees" xml:space="preserve">
+  <value>متابعة الموظفين النشطين</value>
+</data>
+	<data name="Home_Service_ActiveEmployees_Description" xml:space="preserve">
+  <value>متابعة الموظفين النشطين ومعرفة حالتهم الحالية داخل النظام.</value>
+</data>
+	<data name="Benefit2Title" xml:space="preserve">
+  <value>تنظيم الأقسام</value>
+</data>
+	<data name="Benefit2Description" xml:space="preserve">
+  <value>تنظيم الموظفين بشكل واضح داخل الأقسام والهيكل الإداري.</value>
+</data>
+	<data name="English" xml:space="preserve">
+    <value>الإنجليزية</value>
+  </data>
+
+	<data name="Arabic" xml:space="preserve">
+    <value>العربية</value>
+  </data>
+
+</root>
